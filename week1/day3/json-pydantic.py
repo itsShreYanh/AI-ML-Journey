@@ -51,3 +51,10 @@ student = StudentInfo.model_validate_json(result)
 print(student)
 print(student.name)
 print(response.choices[0].message.content)
+
+#read json
+import json
+raw_json=result 
+data_file = json.loads(raw_json)
+tik=StudentInfo(**data_file)
+print(tik.name)
