@@ -15,7 +15,7 @@ client = Groq(api_key=my_api_key)
 model = "openai/gpt-oss-120b"
 
 role = "user"
-prompt = "Best food for me"
+prompt = "Best food for me with a budget of $10 only one meal"
 message_sys = {
     "role": "system",
     "content": "act as a mom"
@@ -31,7 +31,8 @@ message = [
 response = client.chat.completions.create(
     model=model,
     messages=message,
-    max_completion_tokens=300
+    max_completion_tokens=300,
+    temperature=0.7
 )
 
 print(response.choices[0].message.content)
