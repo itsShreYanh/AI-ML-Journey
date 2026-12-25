@@ -1,0 +1,11 @@
+{
+  "job_title": "Software Engineer",
+  "skills_required": [
+    "Python",
+    "Java",
+    "C++",
+    "Artificial Intelligence"
+  ],
+  "cgpa_required": 8.0,
+  "education_required": "Bachelor's degree in Computer Science or related field"
+}

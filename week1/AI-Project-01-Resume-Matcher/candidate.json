@@ -1,0 +1,23 @@
+{
+  "name": "Aarav Mehta",
+  "email": "aarav.mehta@example.com",
+  "phone": "+91 90000 12345",
+  "education": "Bachelor of Technology in Computer Science, Central Institute of Technology (Fictional), 2023–2027",
+  "skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Flask",
+    "REST APIs",
+    "SQL",
+    "SQLite",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman"
+  ],
+  "cgpa": 8.2
+}
