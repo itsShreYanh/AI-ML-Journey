@@ -12,20 +12,17 @@ if not my_api_key:
 clint = Groq(api_key=my_api_key)
 model="qwen/qwen3.8-27b"
 
-def get_news(country,date,context):
+def get_news(country,context):
     news_api=os.getenv("NEWS_API_KEY")
     url = "https://newsapi.org/v2/top-headlines"
     parasm = {
-       "country" : country,
-       "apikey" : news_api,
-       "q": context,
-        "from": date,
-        "to": date,
-        "language": "en"
-    }
+    "country": country,
+    "q": "context",
+    "apiKey": news_api
+}
     print(parasm)
     response = requests.get(url, params=parasm)
     data = response.json()
     return data
-print(get_news("in","2026-12-29","about the gold price"))
+print(get_news("in","about the gold price"))
 print("API key loaded:", bool(news_api))
