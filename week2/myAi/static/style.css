@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #19212b;
+  background: #f3f6fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.chat-shell {
+  width: min(100%, 760px);
+  min-height: min(760px, calc(100vh - 48px));
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 5vw, 42px);
+  border: 1px solid #e1e7ef;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 18px 60px #26364d12;
+}
+
+header { margin-bottom: 24px; }
+.eyebrow { margin: 0 0 7px; color: #5675a0; font-size: 12px; font-weight: 700; letter-spacing: .13em; }
+h1 { margin: 0; font-size: 32px; }
+.subtitle { margin: 6px 0 0; color: #687589; }
+.messages { flex: 1; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; padding: 12px 0 20px; }
+.welcome { margin: auto; color: #8792a2; }
+.message { max-width: 85%; padding: 12px 15px; border-radius: 16px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.message.user { align-self: flex-end; color: #fff; background: #315fba; border-bottom-right-radius: 5px; }
+.message.assistant { align-self: flex-start; background: #f0f3f8; border-bottom-left-radius: 5px; }
+.composer { display: flex; gap: 10px; align-items: flex-end; padding: 10px; border: 1px solid #dce3ed; border-radius: 16px; }
+textarea { flex: 1; resize: vertical; min-height: 42px; max-height: 180px; border: 0; outline: 0; padding: 10px; color: inherit; font: inherit; }
+button { border: 0; border-radius: 11px; padding: 12px 18px; background: #315fba; color: white; font: inherit; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .55; cursor: wait; }
+.status { min-height: 20px; margin: 8px 2px 0; color: #a23b3b; font-size: 13px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }

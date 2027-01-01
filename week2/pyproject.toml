@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "pypdf2>=3.0.1",
     "requests>=2.34.2",
 ]
 
@@ -21,4 +22,6 @@ build-backend = "uv_build"
 [tool.uv.workspace]
 members = [
     "AI-News-Summarizer",
+    "day7",
+    "myAi",
 ]

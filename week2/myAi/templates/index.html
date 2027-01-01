@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyAI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+  <main class="chat-shell">
+    <header>
+      <p class="eyebrow">PERSONAL ASSISTANT</p>
+      <h1>MyAI</h1>
+      <p class="subtitle">Ask a question to get started.</p>
+    </header>
+    <section id="messages" class="messages" aria-live="polite" aria-label="Conversation">
+      <p class="welcome">Your conversation will appear here.</p>
+    </section>
+    <form id="chat-form" class="composer">
+      <label class="sr-only" for="message-input">Your message</label>
+      <textarea id="message-input" name="message" rows="1" placeholder="Write a message…" required maxlength="8000"></textarea>
+      <button id="send-button" type="submit">Send</button>
+    </form>
+    <p id="status" class="status" role="status"></p>
+  </main>
+</body>
+</html>
